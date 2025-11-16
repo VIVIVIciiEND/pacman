@@ -1,0 +1,1 @@
+class Fruit(x: Int , y:Int ) :Entity (x, y, "🍎")
